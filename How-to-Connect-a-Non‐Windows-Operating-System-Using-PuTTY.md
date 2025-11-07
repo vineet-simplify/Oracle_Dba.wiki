@@ -1,4 +1,5 @@
 * What is Putty ?
+
 PuTTY is a free SSH and Telnet client that allows you to remotely access servers and systems. Even though PuTTY is mainly used on Windows, it can also connect from a Windows computer to a non-Windows system such as Linux or macOS via SSH.
 
 Steps to Connect a Non-Windows Operating System Using PuTTY :
@@ -8,7 +9,8 @@ Step 1: Install PuTTY on Your Windows System from link below
 
 Step 2: Get the IP Address of the Non-Windows System from oracle cloud instance like [140.238.225.217]
 <img width="1405" height="157" alt="Screenshot 2025-11-05 055613" src="https://github.com/user-attachments/assets/2820749f-8d26-453d-ad4a-8bd5a531bde4" />
-Step 4: Open PuTTY on Your Windows Computer
+
+Step 3: Open PuTTY on Your Windows Computer
 
 * Launch PuTTY from the Start menu or desktop shortcut.
 
